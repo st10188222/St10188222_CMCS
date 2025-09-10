@@ -1,0 +1,325 @@
+@{
+    ViewData["Title"] = "Lecturer dashboard";
+}
+    <h1 class="px-3">Lecture portal</h1>
+    <p class="px-3">Submit and track your monthly claims</p>
+    <div class="card m-3" style="flex-direction: row; justify-content: center">
+      <a class="btn"
+        ><img
+          src="~/icons/dashboard.svg"
+          alt="dashboard_icon"
+          onclick="dashboard_btn()"
+        />Dashboard</a
+      >
+      <a class="btn"
+        ><img src="~/icons/add.svg" alt="add_claim_icon" onclick="claim_btn()" />New Claim</a
+      >
+    </div>
+    <!-- --------------Dashboard-------------- -->
+    <div class="dashboard" id="lecturer_dashboard">
+      <div class="dashboard_cards">
+        <div class="row row-cols-1 row-cols-md-3 g-4 m-3">
+          <div class="col">
+            <div
+              class="card h-90"
+              style="flex-direction: row; align-items: center"
+            >
+              <img src="~/icons/page.svg" alt="file_img" />
+              <div class="card-body">
+                <h5 class="card-title">1</h5>
+                <p class="card-text">
+                  Pending Review <br />
+                  Awaiting review
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div
+              class="card h-90"
+              style="flex-direction: row; align-items: center"
+            >
+              <img src="~/icons/dollar.svg" alt="file_img" />
+              <div class="card-body">
+                <h5 class="card-title">R12000</h5>
+                <p class="card-text">
+                  Total Amount <br />
+                  All claims combined
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div
+              class="card h-90"
+              style="flex-direction: row; align-items: center"
+            >
+              <img src="~/icons/time.svg" alt="file_img" />
+              <div class="card-body">
+                <h5 class="card-title">2</h5>
+                <p class="card-text">
+                  Total claims <br />
+                  This period
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- --------------Claim overview-------------- -->
+      <div class="card claim_overview bg-white border-bottom box-shadow m-3">
+        <div class="claim_description">
+          <div class="d-flex flew-row">
+            <img src="~/icons/calendar.svg" alt="calander picture" />
+            <h4>Claims Overview</h4>
+          </div>
+          <small>Your submitted claims and their status</small>
+        </div>
+        <div class="table-responsive">
+          <table
+            class="table table-striped table-hover align-middle text-nowrap"
+          >
+            <thead>
+              <tr>
+                <th scope="col">Lecturer</th>
+                <th scope="col">Period</th>
+                <th scope="col">Subject</th>
+                <th scope="col">Hours</th>
+                <th scope="col">Rate</th>
+                <th scope="col">Amount</th>
+                <th scope="col">Status</th>
+                <th scope="col">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Dr. Sarah Johnson
+                  <br />
+                  sarah.johnson@university.edu
+                </td>
+                <td>
+                  March 2024
+                  <br />
+                  Submitted
+                  <br />
+                  15/03/2024
+                </td>
+                <td>Advanced <br />Mathematics</td>
+                <td>45h</td>
+                <td>$75</td>
+                <td>$3,375</td>
+                <td>
+                  <a class="btn btn-secondary" style="border-radius: 5px"
+                    >Approved</a
+                  >
+                </td>
+                <td><img src="~/icons/view.svg" alt="view_img" /></td>
+              </tr>
+              <tr>
+                <td>
+                  Dr. Sarah Johnson
+                  <br />
+                  sarah.johnson@university.edu
+                </td>
+                <td>
+                  March 2024
+                  <br />
+                  Submitted
+                  <br />
+                  15/03/2024
+                </td>
+                <td>Advanced <br />Mathematics</td>
+                <td>45h</td>
+                <td>$75</td>
+                <td>$3,375</td>
+                <td>
+                  <a class="btn btn-secondary" style="border-radius: 5px"
+                    >Approved</a
+                  >
+                </td>
+                <td><img src="~/icons/view.svg" alt="view_img" /></td>
+              </tr>
+              <tr>
+                <td>
+                  Dr. Sarah Johnson
+                  <br />
+                  sarah.johnson@university.edu
+                </td>
+                <td>
+                  March 2024
+                  <br />
+                  Submitted
+                  <br />
+                  15/03/2024
+                </td>
+                <td>Advanced <br />Mathematics</td>
+                <td>45h</td>
+                <td>$75</td>
+                <td>$3,375</td>
+                <td>
+                  <a class="btn btn-secondary" style="border-radius: 5px"
+                    >Approved</a
+                  >
+                </td>
+                <td><img src="~/icons/view.svg" alt="view_img" /></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <!-- --------------New claim------------- -->
+
+    <div
+      class="card add_claim bg-white border-bottom box-shadow m-3 p-3"
+      id="addClaim"
+    >
+      <div class="add_claim_description mb-3">
+        <div class="d-flex flex-row align-items-center mb-2">
+          <img src="~/icons/page.svg" alt="calculator picture" class="me-2" />
+          <h4 class="mb-0">New Monthly Claim</h4>
+        </div>
+        <small
+          >Submit your monthly claim for independent contractor services</small
+        >
+      </div>
+
+      <form>
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="exampleInputName">Lecturer name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="exampleInputName"
+              placeholder="Enter lecturer name"
+            />
+          </div>
+          <div class="col-md-6">
+            <label for="exampleInputEmail1">Email Address</label>
+            <input
+              type="email"
+              class="form-control"
+              id="exampleInputEmail1"
+              placeholder="Enter email"
+            />
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="inputMonth">Month</label>
+            <select id="inputMonth" class="form-control">
+              <option selected disabled>Select Month</option>
+              <option>January</option>
+              <option>February</option>
+              <option>March</option>
+              <option>April</option>
+              <option>May</option>
+              <option>June</option>
+              <option>July</option>
+              <option>August</option>
+              <option>September</option>
+              <option>October</option>
+              <option>November</option>
+              <option>December</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label for="exampleInputYear">Year</label>
+            <input
+              type="text"
+              class="form-control"
+              id="exampleInputYear"
+              placeholder="2025"
+            />
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="Course">Subject/Course</label>
+          <input
+            type="text"
+            class="form-control"
+            id="Course"
+            placeholder="Enter subject or course name"
+          />
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="exampleInputHours">Hours Worked</label>
+            <input
+              type="number"
+              class="form-control"
+              id="exampleInputHours"
+              placeholder="Enter total hours"
+            />
+          </div>
+          <div class="col-md-6">
+            <label for="exampleInputRate">Hourly Rate (R)</label>
+            <input
+              type="number"
+              class="form-control"
+              id="exampleInputRate"
+              placeholder="Enter hourly rate"
+            />
+          </div>
+        </div>
+
+        <div
+          class="card p-3 mb-3 d-flex flex-row justify-content-between align-items-center"
+        >
+          <div class="total_amount_text">
+            <h4>Total Amount</h4>
+            <p id="calculationText">0 hours x R0 per hour</p>
+          </div>
+          <div class="total_amount">
+            <h3 id="totalAmount">R0.00</h3>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-center gap-3">
+          <button type="button" class="btn btn-outline-secondary">
+             Save as draft
+          </button>
+          <button type="submit" class="btn btn-primary">
+            Submit Claim
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      const hoursInput = document.getElementById("exampleInputHours");
+      const rateInput = document.getElementById("exampleInputRate");
+      const calculationText = document.getElementById("calculationText");
+      const totalAmount = document.getElementById("totalAmount");
+      const lecturer_addClaim = document.getElementById("addClaim");
+      const lecturer_dashboard = document.getElementById("lecturer_dashboard");
+
+      lecturer_addClaim.hidden = true;
+
+      function dashboard_btn() {
+        lecturer_addClaim.hidden = true;
+        lecturer_dashboard.hidden = false;
+      }
+      function claim_btn() {
+        lecturer_addClaim.hidden = false;
+        lecturer_dashboard.hidden = true;
+      }
+
+      function calculateTotal() {
+        const hours = parseFloat(hoursInput.value) || 0;
+        const rate = parseFloat(rateInput.value) || 0;
+        const total = hours * rate;
+
+        calculationText.textContent = `${hours} hours x R${rate} per hour`;
+        totalAmount.textContent = `R${total.toFixed(2)}`;
+      }
+
+      hoursInput.addEventListener("input", calculateTotal);
+      rateInput.addEventListener("input", calculateTotal);
+    </script>
+ 

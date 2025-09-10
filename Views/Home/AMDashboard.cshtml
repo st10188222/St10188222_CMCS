@@ -1,0 +1,166 @@
+@{
+    ViewData["Title"] = "am dashboard";
+}
+ <h1 class="px-3">Academic Manager Dashboard</h1>
+    <p class="px-3">Final approval and claim processing</p>
+    <div class="card m-3 justify-content-center">
+      <a class="btn"><img src="" alt="dashboard_icon" />Dashboard</a>
+    </div>
+    <!-- --------------Dashboard-------------- -->
+    <div class="dashboard" id="lecturer_dashboard">
+      <div class="dashboard_cards">
+        <div class="row row-cols-1 row-cols-md-3 g-4 m-3">
+          <div class="col">
+            <div
+              class="card h-90"
+              style="flex-direction: row; align-items: center"
+            >
+              <img src="" alt="file_img" />
+              <div class="card-body">
+                <h5 class="card-title">1</h5>
+                <p class="card-text">
+                  Pending Review <br />
+                  Awaiting review
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div
+              class="card h-90"
+              style="flex-direction: row; align-items: center"
+            >
+              <img src="" alt="file_img" />
+              <div class="card-body">
+                <h5 class="card-title">R12000</h5>
+                <p class="card-text">
+                  Total Amount <br />
+                  All claims combined
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div
+              class="card h-90"
+              style="flex-direction: row; align-items: center"
+            >
+              <img src="" alt="file_img" />
+              <div class="card-body">
+                <h5 class="card-title">2</h5>
+                <p class="card-text">
+                  Total claims <br />
+                  This period
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- --------------Claim overview-------------- -->
+      <div class="card claim_overview bg-white border-bottom box-shadow m-3">
+        <div class="claim_description">
+          <div class="d-flex flew-row">
+            <img src="" alt="calander picture" />
+            <h4>Claims Overview</h4>
+          </div>
+          <small>Your submitted claims and their status</small>
+        </div>
+        <div class="table-responsive">
+          <table
+            class="table table-striped table-hover align-middle text-nowrap"
+          >
+            <thead>
+              <tr>
+                <th scope="col">Lecturer</th>
+                <th scope="col">Period</th>
+                <th scope="col">Subject</th>
+                <th scope="col">Hours</th>
+                <th scope="col">Rate</th>
+                <th scope="col">Amount</th>
+                <th scope="col">Status</th>
+                <th scope="col">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  Dr. Sarah Johnson
+                  <br />
+                  sarah.johnson@university.edu
+                </td>
+                <td>
+                  March 2024
+                  <br />
+                  Submitted
+                  <br />
+                  15/03/2024
+                </td>
+                <td>Advanced <br />Mathematics</td>
+                <td>45h</td>
+                <td>$75</td>
+                <td>$3,375</td>
+                <td>
+                  <a class="btn btn-secondary" style="border-radius: 5px"
+                    >Approved</a
+                  >
+                </td>
+                <td><img src="" alt="view_img" /></td>
+              </tr>
+              <tr>
+                <td>
+                  Dr. Sarah Johnson
+                  <br />
+                  sarah.johnson@university.edu
+                </td>
+                <td>
+                  March 2024
+                  <br />
+                  Submitted
+                  <br />
+                  15/03/2024
+                </td>
+                <td>Advanced <br />Mathematics</td>
+                <td>45h</td>
+                <td>$75</td>
+                <td>$3,375</td>
+                <td>
+                  <a class="btn btn-secondary" style="border-radius: 5px"
+                    >Approved</a
+                  >
+                </td>
+                <td><img src="" alt="view_img" /></td>
+              </tr>
+              <tr>
+                <td>
+                  Dr. Sarah Johnson
+                  <br />
+                  sarah.johnson@university.edu
+                </td>
+                <td>
+                  March 2024
+                  <br />
+                  Submitted
+                  <br />
+                  15/03/2024
+                </td>
+                <td>Advanced <br />Mathematics</td>
+                <td>45h</td>
+                <td>$75</td>
+                <td>$3,375</td>
+                <td>
+                  <a class="btn btn-secondary" style="border-radius: 5px"
+                    >Submitted Claim</a
+                  >
+                </td>
+                <td>
+                  <img src="" alt="view_img" />
+                  <img src="" alt="approve_img" />
+                  <img src="" alt="decline_img" />
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>

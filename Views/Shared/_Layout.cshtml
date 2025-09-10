@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CMCS</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/CMCS.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+      <nav
+        class="navbar navbar-expand-sm navbar-light bg-white border-bottom box-shadow mb-3"
+        style="max-width: 95vw"
+      >
+        <div class="container-fluid">
+          <div class="nav_title d-flex flex-start">
+            <div class="logo">
+              <a
+                class="navbar-brand"
+                asp-area=""
+                asp-controller="Home"
+                asp-action="Index"
+                ><img src="~/icons/page.svg" alt="claim-tracker-icon"
+              /></a>
+            </div>
+
+            <div class="d-flex" style="flex-direction: column">
+              <h3>Claim Tracker</h3>
+              <small>Contract Monthly Claim System</small>
+            </div>
+          </div>
+
+        <div class="dropdown">
+          <button
+            class="btn btn-secondary dropdown-toggle"
+            type="button"
+            id="dropdownMenuButton"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Dr. Sarah Johnson
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end px-2" aria-labelledby="dropdownMenuButton" style="max-width: 90vw">
+            <li><h6 class="dropdown-header">Dr. Sarah Johnson</h6></li>
+            <li><small class="dropdown-header">Independent Contractor</small></li>
+            <li><hr class="dropdown-divider"></li>
+            <li>
+              <a class="dropdown-item" href="@Url.Action("LecturerDashboard","Home")">
+                Switch to <br /> Lecturer view
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="@Url.Action("PCDashboard","Home")">
+                Switch to <br /> Program Co-ordinator view
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="@Url.Action("AMDashboard","Home")">
+                Switch to <br /> Academic Manager view
+              </a>
+            </li>
+          </ul>
+        </div>      
+
+        </div>
+      </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

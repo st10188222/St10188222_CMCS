@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Sign in Page";
+}
+
+
+
+    <div class="login_form">
+      <form class="form">
+        <p class="title">Login</p>
+
+        <label>
+          <input required="" placeholder="" type="email" class="input" />
+          <span>Email</span>
+        </label>
+
+        <label>
+          <input required="" placeholder="" type="password" class="input" />
+          <span>Password</span>
+        </label>
+        <a href="@Url.Action("LecturerDashboard","Home")" class="btn btn-primary">
+            Login
+        </a>
+        <p class="signup">Don't have an account? <a href="@Url.Action("Register","Home")">Register</a></p>
+      </form>
+    </div>

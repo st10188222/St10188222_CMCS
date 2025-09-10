@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Register page";
+}
+    <div class="register_form">
+      <form class="form">
+        <p class="title">Register</p>
+
+        <div class="flex">
+          <label>
+            <input required="" placeholder="" type="text" class="input" />
+            <span>Firstname</span>
+          </label>
+
+          <label>
+            <input required="" placeholder="" type="text" class="input" />
+            <span>Lastname</span>
+          </label>
+        </div>
+
+        <label>
+          <input required="" placeholder="" type="email" class="input" />
+          <span>Email</span>
+        </label>
+
+        <label>
+          <input required="" placeholder="" type="password" class="input" />
+          <span>Password</span>
+        </label>
+        <label>
+          <input required="" placeholder="" type="password" class="input" />
+          <span>Confirm password</span>
+        </label>
+        <label>
+          <select required>
+            <option value="" disabled selected hidden></option>
+            <option value="lecturer">Lecturer</option>
+            <option value="manager">Program Manager</option>
+            <option value="coordinator">Program Coordinator</option>
+          </select>
+          <span>Role</span>
+        </label>
+        <a href="@Url.Action("Index","Home")" class="btn btn-primary">
+          Submit
+        </a>
+        <p class="signin">Already have an acount ? <a href="@Url.Action("Index","Home")">Sign in</a></p>
+      </form>
+    </div>
